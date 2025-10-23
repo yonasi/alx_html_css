@@ -1,0 +1,54 @@
+body {
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+}
+
+main {
+    display: flex;
+    flex-direction: row;
+    flex:auto
+}
+
+article {
+    flex: 2;
+    overflow-y: auto;
+    background-color: lightgray;
+}
+
+aside {
+    flex: 1;
+    overflow-y: auto;
+    background-color: rgb(230, 230, 218);
+}
+
+header, footer {
+    height: 20px;
+    background-color: darkgray;
+    line-height: 20px;
+}
+footer {
+    text-align: center;
+}
+
+header.sticky-header ul {
+    text-align: left;
+    align-self: auto;
+}
+
+
+.sticky-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 60px;
+    padding: 0 20px;
+}
+
+.logo {
+    max-height: 100%; 
+    width: auto;
+    display: block;
+}
+
+
